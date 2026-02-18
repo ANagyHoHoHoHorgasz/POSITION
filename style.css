@@ -1,0 +1,103 @@
+* {
+    box-sizing: border-box;
+}
+main{
+    max-width: 1000px;
+    width: 80%;
+    margin: auto;
+    background-color: purple;
+    padding: 10px;
+}
+nav ul {
+    display: grid;
+    grid-template-columns: 100px 100px;
+    list-style-type: none;
+    gap: 3px;
+    padding: 0px;
+}
+nav ul li{
+    background-color: aqua;
+
+}
+
+header{
+    padding: 60px 0 0 0;
+}
+
+nav ul a{
+    text-decoration: none;
+}
+nav ul li:hover{
+    background-color: blueviolet;
+}
+body {
+    margin: 0;
+}
+
+nav{
+    position: fixed;
+    top: 0;
+    left: 0;
+    right: 0;
+    background-color: cornflowerblue;
+    z-index: 10;
+}
+#elso {
+    border: 1px solid brown;
+    padding: 10px;
+    position: relative;/*amihez képest akarom absolutal elhelyezni az ele,et arra kell ráirni position:relativeet*/
+}
+#elso span{
+    position: absolute;
+    color: red;
+    font-weight: bold;
+    font-size: 30px;
+    right: 10px;
+    bottom: 10px;
+}
+
+
+
+
+
+.kosar #elem{
+    position: relative;
+    font-size: 30px;
+    
+}
+
+.kosar #szam {
+    position: absolute;
+    left: 30px;
+    background-color: red;
+    padding: 0 4px 0 4px;
+    border-radius: 25px;
+}
+
+
+
+
+
+
+.rating {
+  unicode-bidi: bidi-override; /* Biztosítja az irányítottságot */
+  font-size: 2rem;
+  display: inline-block;
+}
+
+.star {
+  display: inline-block;
+  color: #ccc;
+  cursor: pointer;
+  transition: color 0.1s;
+}
+
+/* 1. Ha a doboz fölött van az egér, minden csillag sárga */
+.rating:hover .star {
+  color: #ffcc00;
+}
+
+/* 2. Az éppen érintett csillag UTÁNI csillagok legyenek szürkék */
+.star:hover ~ .star {
+  color: #ccc;
+}
